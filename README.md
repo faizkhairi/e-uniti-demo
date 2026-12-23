@@ -16,7 +16,7 @@ demo link. It intentionally contains no source code.
 
 ## Try the demo
 
-Open **https://e-uniti.vercel.app** and sign in with a demo account:
+Open **https://e-uniti.vercel.app** and sign in with a demo account. e-Uniti is an independent demo, not a live government system; the `demo.gov.my` addresses are demo sign-in names, not real mailboxes.
 
 | Account | Password | Role |
 |---|---|---|
